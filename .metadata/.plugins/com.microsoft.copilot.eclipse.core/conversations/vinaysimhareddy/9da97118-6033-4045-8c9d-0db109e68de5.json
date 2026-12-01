@@ -1,0 +1,94 @@
+{
+  "conversationId": "9da97118-6033-4045-8c9d-0db109e68de5",
+  "title": "Implementation of ClerkWebhookController",
+  "requesterUsername": "vinaysimhareddy",
+  "responderUsername": "GitHub Copilot",
+  "turns": [
+    {
+      "message": {
+        "text": "hello"
+      },
+      "currentDocument": {
+        "uri": "/CloudShareapi/src/main/java/com/cloudshare/controller/ClerkWebhookController.java"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Qwen2.5-Coder",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "87309a2b-e864-4a0f-91fd-a933545fc977",
+      "role": "user",
+      "timestamp": "2026-09-12T10:28:25.533587200Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [],
+        "editAgentRounds": [
+          {
+            "roundId": 1,
+            "reply": "{\"name\": \"read_file\", \"arguments\": {\"file_path\": \"d:\\\\Projects\\\\cloud share\\\\CloudShareapi\\\\src\\\\main\\\\java\\\\com\\\\cloudshare\\\\controller\\\\ClerkWebhookController.java\"}}",
+            "toolCalls": []
+          }
+        ],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "Qwen2.5-Coder",
+        "billingMultiplier": 0.0
+      },
+      "suggestedTitle": "Implementation of ClerkWebhookController",
+      "turnId": "87309a2b-e864-4a0f-91fd-a933545fc977",
+      "role": "copilot",
+      "timestamp": "2026-09-12T10:28:26.041890900Z"
+    },
+    {
+      "message": {
+        "text": "Start implementation"
+      },
+      "currentDocument": {
+        "uri": "/CloudShareapi/src/main/java/com/cloudshare/controller/ClerkWebhookController.java"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Qwen2.5-Coder",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "82aa0971-87e6-4a7d-a558-475ead6f405f",
+      "role": "user",
+      "timestamp": "2026-09-12T10:29:16.799634600Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "billingMultiplier": 0.0
+      },
+      "turnId": "82aa0971-87e6-4a7d-a558-475ead6f405f",
+      "role": "copilot",
+      "timestamp": "2026-09-12T10:29:16.847584700Z"
+    }
+  ],
+  "creationDate": "2026-09-12T10:28:25.499293400Z",
+  "lastMessageDate": "2026-09-12T10:30:28.099716500Z"
+}

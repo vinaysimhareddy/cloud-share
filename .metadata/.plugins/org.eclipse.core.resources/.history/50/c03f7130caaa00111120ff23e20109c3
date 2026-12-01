@@ -1,0 +1,10 @@
+spring.mongodb.uri=mongodb+srv://pvinaysimhareddy333_db_user:IwikW6OKq97PSjt8@cloudshare.nhjvcor.mongodb.net/CloudShare
+server.port=8081
+
+server.servlet.context-path=/api/v1.0
+spring.data.mongodb.auto-index-creation=true
+
+spring.autoconfigure.exclude=org.springframework.boot.autoconfigure.security.servlet.SecurityAutoConfiguration
+
+clerk.issuer=https://noble-minnow-6923.clerk.accounts.dev
+clerk.jwks-url=https://noble-minnow-6923.clerk.accounts.dev/.well-known/jwks.json

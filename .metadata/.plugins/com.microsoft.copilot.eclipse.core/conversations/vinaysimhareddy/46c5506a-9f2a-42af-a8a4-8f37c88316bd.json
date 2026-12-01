@@ -1,0 +1,391 @@
+{
+  "conversationId": "46c5506a-9f2a-42af-a8a4-8f37c88316bd",
+  "title": "clear the error in thepom.xml file",
+  "requesterUsername": "vinaysimhareddy",
+  "responderUsername": "GitHub Copilot",
+  "turns": [
+    {
+      "message": {
+        "text": "clear the error in thepom.xml file"
+      },
+      "currentDocument": {
+        "uri": "/CloudShareapi/pom.xml"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Qwen2.5-Coder",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "2173fe03-70b4-44cc-b687-5c0365c90b74",
+      "role": "user",
+      "timestamp": "2026-08-30T03:49:06.749168Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "billingMultiplier": 0.0
+      },
+      "turnId": "2173fe03-70b4-44cc-b687-5c0365c90b74",
+      "role": "copilot",
+      "timestamp": "2026-08-30T03:49:06.797092400Z"
+    },
+    {
+      "message": {
+        "text": "clear the error in thepom.xml file"
+      },
+      "currentDocument": {
+        "uri": "/CloudShareapi/pom.xml"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Qwen2.5-Coder",
+      "chatMode": "Agent",
+      "customChatModeId": "file:///c%3A/snapshot/copilot-language-server-internal/dist/assets/agents/Plan.agent.md",
+      "needToolCallConfirmation": true,
+      "turnId": "aed69cc9-0483-406b-96c3-8aa70f37f7cb",
+      "role": "user",
+      "timestamp": "2026-08-30T03:49:44.445394300Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "billingMultiplier": 0.0
+      },
+      "turnId": "aed69cc9-0483-406b-96c3-8aa70f37f7cb",
+      "role": "copilot",
+      "timestamp": "2026-08-30T03:49:44.853350700Z"
+    },
+    {
+      "message": {
+        "text": "clear the error in thepom.xml file"
+      },
+      "currentDocument": {
+        "uri": "/CloudShareapi/pom.xml"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Qwen2.5-Coder",
+      "chatMode": "Agent",
+      "customChatModeId": "file:///c%3A/snapshot/copilot-language-server-internal/dist/assets/agents/Plan.agent.md",
+      "needToolCallConfirmation": true,
+      "turnId": "1302cdcf-4670-47d5-907c-256a6a9fc348",
+      "role": "user",
+      "timestamp": "2026-08-30T03:49:55.488235500Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "billingMultiplier": 0.0
+      },
+      "turnId": "1302cdcf-4670-47d5-907c-256a6a9fc348",
+      "role": "copilot",
+      "timestamp": "2026-08-30T03:49:55.531216800Z"
+    },
+    {
+      "message": {
+        "text": "clear the error in thepom.xml file"
+      },
+      "currentDocument": {
+        "uri": "/CloudShareapi/pom.xml"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Agent",
+      "customChatModeId": "file:///c%3A/snapshot/copilot-language-server-internal/dist/assets/agents/Plan.agent.md",
+      "needToolCallConfirmation": true,
+      "turnId": "b52cef1d-c529-42ff-a169-50f8f2c6e69b",
+      "role": "user",
+      "timestamp": "2026-08-30T03:50:39.285435500Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "No model configuration found",
+              "code": -1
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "auto",
+        "billingMultiplier": 0.0
+      },
+      "turnId": "b52cef1d-c529-42ff-a169-50f8f2c6e69b",
+      "role": "copilot",
+      "timestamp": "2026-08-30T03:50:39.317951500Z"
+    },
+    {
+      "message": {
+        "text": "Start implementation"
+      },
+      "currentDocument": {
+        "uri": "/CloudShareapi/pom.xml"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "7e21d221-aa34-4d36-9319-6ca2290187d9",
+      "role": "user",
+      "timestamp": "2026-08-30T03:50:50.210524500Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "No model configuration found",
+              "code": -1
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "auto",
+        "billingMultiplier": 0.0
+      },
+      "turnId": "7e21d221-aa34-4d36-9319-6ca2290187d9",
+      "role": "copilot",
+      "timestamp": "2026-08-30T03:50:50.240497800Z"
+    },
+    {
+      "message": {
+        "text": "clear the error in thepom.xml file"
+      },
+      "currentDocument": {
+        "uri": "/CloudShareapi/pom.xml"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Qwen2.5-Coder",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "6bef142e-9f61-4bac-a42e-fce1e0cac53e",
+      "role": "user",
+      "timestamp": "2026-08-30T03:51:03.240458100Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "billingMultiplier": 0.0
+      },
+      "turnId": "6bef142e-9f61-4bac-a42e-fce1e0cac53e",
+      "role": "copilot",
+      "timestamp": "2026-08-30T03:51:03.285868200Z"
+    },
+    {
+      "message": {
+        "text": "clear the error in thepom.xml file"
+      },
+      "currentDocument": {
+        "uri": "/CloudShareapi/pom.xml"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Agent",
+      "customChatModeId": "file:///c%3A/snapshot/copilot-language-server-internal/dist/assets/agents/Plan.agent.md",
+      "needToolCallConfirmation": true,
+      "turnId": "5f495acd-e7d5-48be-8ac6-4d05969d0adf",
+      "role": "user",
+      "timestamp": "2026-08-30T03:51:25.178035100Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "No model configuration found",
+              "code": -1
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "auto",
+        "billingMultiplier": 0.0
+      },
+      "turnId": "5f495acd-e7d5-48be-8ac6-4d05969d0adf",
+      "role": "copilot",
+      "timestamp": "2026-08-30T03:51:25.303871700Z"
+    },
+    {
+      "message": {
+        "text": "Save the resulting plan as is into a file (`plan-${camelCaseName}.prompt.md` without frontmatter) for further refinement."
+      },
+      "currentDocument": {
+        "uri": "/CloudShareapi/pom.xml"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "0fdc56e7-d2d1-4941-924e-1d9e555541fd",
+      "role": "user",
+      "timestamp": "2026-08-30T03:51:28.128695800Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "No model configuration found",
+              "code": -1
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "auto",
+        "billingMultiplier": 0.0
+      },
+      "turnId": "0fdc56e7-d2d1-4941-924e-1d9e555541fd",
+      "role": "copilot",
+      "timestamp": "2026-08-30T03:51:28.167144500Z"
+    },
+    {
+      "message": {
+        "text": "clear the error in thepom.xml file"
+      },
+      "currentDocument": {
+        "uri": "/CloudShareapi/pom.xml"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Ask",
+      "needToolCallConfirmation": true,
+      "turnId": "9980f816-33af-4213-bdee-482f6818395c",
+      "role": "user",
+      "timestamp": "2026-08-30T03:52:03.710121Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "No model configuration found",
+              "code": -1
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "auto",
+        "billingMultiplier": 0.0
+      },
+      "turnId": "9980f816-33af-4213-bdee-482f6818395c",
+      "role": "copilot",
+      "timestamp": "2026-08-30T03:52:03.763620100Z"
+    }
+  ],
+  "creationDate": "2026-08-30T03:49:06.744939100Z",
+  "lastMessageDate": "2026-08-30T03:52:03.836727700Z"
+}

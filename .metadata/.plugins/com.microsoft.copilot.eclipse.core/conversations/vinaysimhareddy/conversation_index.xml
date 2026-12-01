@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><user username="vinaysimhareddy">
+    <conversations>
+        <conversation conversationId="e3bb4705-6f53-4844-908d-a103a3868d61" creationDate="2026-08-30T02:45:18.524329300Z" lastMessageDate="2026-08-30T03:48:16.862276200Z" title="Fixing pom.xml Dependencies for Spring Boot"/>
+        <conversation conversationId="46c5506a-9f2a-42af-a8a4-8f37c88316bd" creationDate="2026-08-30T03:49:06.744939100Z" lastMessageDate="2026-08-30T03:52:03.836727700Z" title="clear the error in thepom.xml file"/>
+        <conversation conversationId="38a13f73-0030-4e74-b14f-531407d5ba12" creationDate="2026-08-30T03:52:39.225871800Z" lastMessageDate="2026-08-30T03:53:43.847965400Z" title="clear the error in thepom.xml file"/>
+        <conversation conversationId="9da97118-6033-4045-8c9d-0db109e68de5" creationDate="2026-09-12T10:28:25.499293400Z" lastMessageDate="2026-09-12T10:30:28.099716500Z" title="Implementation of ClerkWebhookController"/>
+        <conversation conversationId="bd86043b-ecb8-427a-8a4d-52880d02c0c0" creationDate="2026-09-13T07:20:51.328367900Z" lastMessageDate="2026-09-13T07:26:05.649700100Z" title="Project Overview Inquiry"/>
+    </conversations>
+</user>

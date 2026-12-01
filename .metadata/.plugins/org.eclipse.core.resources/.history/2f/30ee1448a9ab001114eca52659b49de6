@@ -1,0 +1,5 @@
+package com.cloudshare.service;
+
+public class UserCreditsService {
+
+}

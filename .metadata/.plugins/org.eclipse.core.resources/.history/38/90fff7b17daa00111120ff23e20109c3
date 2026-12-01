@@ -1,0 +1,26 @@
+package com.cloudshare.security;
+
+import java.security.PublicKey;
+import java.util.HashMap;
+import java.util.Map;
+
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Component;
+
+@Component
+public class ClerkJwksProvider {
+	
+	
+	@Value("${clerk.jwks-url}")
+	private String jwksUrl;
+	private final Map<String , PublicKey>keyCache= new HashMap<>();
+	private long lastFetchTime =0;
+	private static long CACHE_TTL = 3600000;
+	
+	
+	public PublicKey getPublickey(String kid) throws Exception{
+		if(keyCache.contains(kid) && System.currentTimeMills()-lastFetchTime < CACHE_TTL) {
+			return keyCache.get(kid);
+		}
+	}
+}

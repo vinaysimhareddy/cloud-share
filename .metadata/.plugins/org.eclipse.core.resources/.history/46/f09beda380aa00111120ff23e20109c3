@@ -1,0 +1,5 @@
+package com.cloudshare.security;
+
+public class ClerkJwtAuthFilter {
+
+}
